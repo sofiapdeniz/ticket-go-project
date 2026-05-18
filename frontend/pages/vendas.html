@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comprar Ingressos</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🎫 Sistema de Ingressos</h1>
+    <nav>
+      <a href="../index.html">Eventos</a>
+      <a href="vendas.html" class="active">Compras</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="form-compra">
+      <h2>Comprar Ingresso</h2>
+      <form id="compraForm">
+        <select id="evento_id" required>
+          <option value="">Selecione um evento</option>
+        </select>
+        <input type="text" id="comprador_nome" placeholder="Seu nome" required>
+        <input type="email" id="comprador_email" placeholder="Seu e-mail" required>
+        <input type="number" id="quantidade" placeholder="Quantidade" min="1" required>
+        <button type="submit">Comprar</button>
+      </form>
+    </section>
+
+    <section id="lista-vendas">
+      <h2>Minhas Compras</h2>
+      <div id="vendas-container"></div>
+    </section>
+  </main>
+
+  <script src="../js/vendas.js"></script>
+</body>
+</html>

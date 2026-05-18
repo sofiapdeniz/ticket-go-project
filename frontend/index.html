@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Ingressos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🎫 Sistema de Ingressos</h1>
+    <nav>
+      <a href="index.html" class="active">Eventos</a>
+      <a href="pages/vendas.html">Compras</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="form-evento">
+      <h2>Cadastrar Evento</h2>
+      <form id="eventoForm">
+        <input type="text" id="nome" placeholder="Nome do evento" required>
+        <input type="datetime-local" id="data" required>
+        <input type="text" id="local" placeholder="Local" required>
+        <input type="number" id="capacidade" placeholder="Capacidade" min="1" required>
+        <input type="number" id="preco" placeholder="Preço (R$)" min="0" step="0.01" required>
+        <button type="submit">Cadastrar</button>
+      </form>
+    </section>
+
+    <section id="lista-eventos">
+      <h2>Eventos Disponíveis</h2>
+      <div id="eventos-container"></div>
+    </section>
+  </main>
+
+  <script src="js/eventos.js"></script>
+</body>
+</html>
